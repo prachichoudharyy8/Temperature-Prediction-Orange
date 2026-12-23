@@ -21,7 +21,7 @@ This project explores weather data and uses Machine Learning in Orange Data Mini
 | File | Description |
 |---|---|
 | `weatherHistory.csv` | Training dataset |
-| `weather_forecast_data(1).csv` | New case dataset |
+| `weather_forecast_data.csv` | New case dataset |
 | `.ows` workflow | Orange workflow |
 | `01_Orange_Workflow.png` | Workflow screenshot |
 | `02_Temperature_Predictions.png` | Prediction results screenshot |
