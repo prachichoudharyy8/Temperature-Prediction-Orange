@@ -34,3 +34,17 @@ Data Import → Preprocessing → Data Exploration → Linear Regression → Mod
 
 ## Project Status
 The Orange workflow and supporting files are uploaded for review.
+
+## Model Performance
+
+The Linear Regression model was evaluated using 10-fold cross-validation in Orange Data Mining.
+
+| Evaluation Metric | Result |
+|---|---:|
+| RMSE | 0.949 |
+| MAE | 0.741 |
+| R² | 0.990 |
+
+The evaluation indicates a strong fit on the original weather dataset.
+
+*Note: These metrics describe cross-validation performance on the original dataset. They do not independently establish accuracy on the separate forecast dataset.*
